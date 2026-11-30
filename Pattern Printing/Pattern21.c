@@ -7,7 +7,7 @@
 int main()
 {
     int m, nst = 1;
-    printf("Enter number of Rows.");
+    printf("Enter number of Rows."); 
     scanf("%d", &m);
     for (int i = 1; i <= m; i++)
     {

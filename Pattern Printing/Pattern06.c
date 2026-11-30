@@ -1,17 +1,19 @@
 // 1
-// 13
-// 135
-// 1357
-// 13579
+// 12
+// 123
+// 1234 
+// 12345
 #include <stdio.h>
 int main()
 {
-    int m;
+    int m, n;
     printf("Enter the rows:");
     scanf("%d", &m);
+    printf("Enter the columns:");
+    scanf("%d", &n);
     for (int i = 1; i <= m; i++)
     {
-        for (int j = 1; j <= 2 * i - 1; j = j + 2)
+        for (int j = 1; j <= i; j++)
         {
             printf("%d", j);
         }

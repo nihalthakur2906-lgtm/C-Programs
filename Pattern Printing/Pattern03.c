@@ -4,7 +4,7 @@
 // $$$$$
 // $$$$$
 #include <stdio.h>
-int main()
+int main() 
 {
     int m, n;
     printf("Enter the rows:");

@@ -7,7 +7,7 @@
 int main()
 {
     int m;
-    printf("Enter the Rows:");
+    printf("Enter the Rows:"); 
     scanf("%d", &m);
     for (int i = 1; i <= m; i++)
     {

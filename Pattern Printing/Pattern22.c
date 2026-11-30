@@ -13,7 +13,7 @@ int main()
     {
         for (int j = 1; j <= m - i; j++)
         {
-            printf(" ");
+            printf(" "); 
         }
         for (int k = 65; k <= nst; k++)
 

@@ -1,10 +1,10 @@
-// *****
-// *****
-// *****
-// *****
-// *****
+// 12345
+// 12345
+// 12345
+// 12345
+// 12345
 #include <stdio.h>
-int main()
+int main() 
 {
     int m, n;
     printf("Enter the rows:");
@@ -15,7 +15,7 @@ int main()
     {
         for (int j = 1; j <= n; j++)
         {
-            printf("*");
+            printf("%d", j);
         }
         printf("\n");
     }

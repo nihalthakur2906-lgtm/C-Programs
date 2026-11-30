@@ -1,9 +1,9 @@
-// ABCD
-// ABCD
-// ABCD
-// ABCD
-// ABCD
-#include <stdio.h>
+// *****
+// ****
+// ***
+// **
+// *
+#include <stdio.h> 
 int main()
 {
     int m;
@@ -11,9 +11,9 @@ int main()
     scanf("%d", &m);
     for (int i = 1; i <= m; i++)
     {
-        for (int j = 65; j <= 68; j = j + 1)
+        for (int j = m; j >= i; j--)        
         {
-            printf("%c", j);
+            printf("*");
         }
         printf("\n");
     }

@@ -1,17 +1,19 @@
-// *
-// **
-// ***
-// ****
+// *****
+// *****
+// *****
+// *****
 // *****
 #include <stdio.h>
-int main()
+int main() 
 {
-    int m;
+    int m, n;
     printf("Enter the rows:");
     scanf("%d", &m);
+    printf("Enter the columns:");
+    scanf("%d", &n);
     for (int i = 1; i <= m; i++)
     {
-        for (int j = 1; j <= i; j++)
+        for (int j = 1; j <= n; j++)
         {
             printf("*");
         }
